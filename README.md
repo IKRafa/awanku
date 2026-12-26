@@ -26,7 +26,7 @@ Silakan unduh versi terbaru di halaman **[Releases](https://github.com/IKRafa/aw
 
 ---
 
-## Untuk Pengembang
+## Untuk Developer
 
 ### Struktur Proyek
 - `core/` — Logika inti Rust: deteksi mDNS (`discovery.rs`), sesi & transfer file (`session.rs`), enkripsi paket (`wire.rs`).
