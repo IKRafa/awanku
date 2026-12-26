@@ -1,0 +1,19 @@
+[package]
+name = "awanku"
+version = "0.1.0"
+edition = "2021"
+[lib]
+name = "awanku_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[dependencies]
+awanku-core = { path = "../core" }
+serde_json = "1"
+tauri = { version = "2", features = ["custom-protocol"] }
+tauri-plugin-dialog = "2"
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-updater = "2"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

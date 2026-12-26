@@ -1,0 +1,39 @@
+{
+  "productName": "Awanku",
+  "version": "0.1.0",
+  "identifier": "id.rafa.awanku",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "createUpdaterArtifacts": true,
+    "publisher": "Rafa",
+    "shortDescription": "Transfer file lokal cepat dan terenkripsi",
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDgyODgyQjk1QTI1NTIzOTUKUldTVkkxV2lsU3VJZ200SktEY2gxQkR3bHYvUC9HbzlKcU83RGl4UkNSYmhvb01aODBSYkYvTSsK",
+      "endpoints": [
+        "https://github.com/IKRafa/awanku/releases/latest/download/latest.json"
+      ]
+    }
+  }
+}

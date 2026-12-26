@@ -1,0 +1,35 @@
+name: Rilis Awanku
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  rilis-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pasang Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo
+        uses: swatinem/rust-cache@v2
+
+      - name: Bangun dan rilis installer Windows
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+        with:
+          projectPath: app
+          args: --bundles nsis
+          tagName: v__VERSION__
+          releaseName: 'Awanku v__VERSION__'
+          releaseBody: 'Rilis otomatis Awanku versi __VERSION__.'
+          releaseDraft: false
+          prerelease: false

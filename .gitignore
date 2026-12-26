@@ -1,0 +1,6 @@
+/target/
+**/build/
+*.jks
+*.keystore
+app/gen/android/keystore.properties
+.tauri/
