@@ -36,6 +36,9 @@ class Berkas(private val act: AppCompatActivity) {
   @JavascriptInterface
   fun bukaDownload() { act.runOnUiThread { act.startActivity(Intent(DownloadManager.ACTION_VIEW_DOWNLOADS)) } }
 
+  @JavascriptInterface
+  fun bukaUrl(url: String) { act.runOnUiThread { act.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) } }
+
   // Salin file pilihan ke cache agar bisa dibaca sebagai path biasa.
   private fun salin(uris: List<Uri>) {
     if (uris.isEmpty()) return
