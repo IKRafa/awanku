@@ -35,7 +35,6 @@ Silakan unduh versi terbaru di halaman **[Releases](https://github.com/IKRafa/aw
 
 ### Menjalankan & Build Lokal
 - **Prasyarat:** Rust (`rustup.rs`), Visual Studio Build Tools (C++), dan WebView2.
-- **Uji desktop dua jendela:** `jalankan-dua-jendela.bat`
+- **Jalankan di desktop:** `jalankan-laptop.bat`
 - **Build installer Windows:** `buat-installer.bat`
-- **Uji unit & integrasi:** `cargo test --workspace`
 - **Android:** jalankan `siapkan-android.bat` (sekali), lalu `jalankan-hp.bat` saat HP tersambung USB.

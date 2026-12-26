@@ -4,3 +4,12 @@
 *.keystore
 app/gen/android/keystore.properties
 .tauri/
+
+# File uji lokal & file hasil generate yang tidak perlu di repo
+core/tests/
+jalankan-dua-jendela.bat
+app/gen/schemas/
+app/icons/ios/
+app/icons/Square*Logo.png
+app/icons/StoreLogo.png
+awanku-icon.png
